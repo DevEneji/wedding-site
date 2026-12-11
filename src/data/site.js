@@ -3,12 +3,12 @@ export const config = {
   groom: 'Chidi',
   monogram: 'C & A',
   eventName: 'The Okonkwos',
-  date: '2026-11-25T10:00:00',
-  dateLabel: 'Saturday, 22nd March 2026',
+  date: '2027-02-25T10:00:00',
+  dateLabel: 'Saturday, 25th February 2027',
   ceremonyVenue: 'St. Michael\'s Cathedral, GRA',
   receptionVenue: 'The Pearl Event Centre, Lekki',
   dressCode: 'Teal, Champagne & White',
-  rsvpDeadline: '1st February 2026',
+  rsvpDeadline: '1st February 2027',
 }
 
 export const tracks = [

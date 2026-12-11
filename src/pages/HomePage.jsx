@@ -1,9 +1,9 @@
-import React from 'react'
 import Nav from '../components/Nav'
 import HeroSection from '../components/HeroSection'
 import GallerySection from '../components/GallerySection'
 import WrappedSection from '../components/WrappedSection'
 import RSVPSection from '../components/RSVPSection'
+import GiftSection from '../components/GiftSection'
 import Footer from '../components/Footer'
 
 export default function HomePage() {
@@ -15,6 +15,7 @@ export default function HomePage() {
         <GallerySection />
         <WrappedSection />
         <RSVPSection />
+        <GiftSection />
       </main>
       <Footer />
     </div>
