@@ -52,7 +52,7 @@ export const tracks = [
 
 export const galleryImages = [
   {
-    src: '/m3.png',
+    src: '/f1.png',
     alt: 'Amara and Chidi at the beach in Badagry',
   },
   {
