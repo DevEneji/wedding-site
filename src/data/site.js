@@ -52,7 +52,7 @@ export const tracks = [
 
 export const galleryImages = [
   {
-    src: '/f2.jpg',
+    src: '/f1.jpg',
     alt: '',
   },
   {
@@ -68,7 +68,7 @@ export const galleryImages = [
     alt: 'Candid laughter during the shoot',
   },
   {
-    src: 'f5.jpg',
+    src: 'f6.jpg',
     alt: 'Evening portrait by the water',
   },
 ]
