@@ -52,23 +52,23 @@ export const tracks = [
 
 export const galleryImages = [
   {
-    src: '/f1.png',
-    alt: 'Amara and Chidi at the beach in Badagry',
+    src: '/f2.jpg',
+    alt: '',
   },
   {
-    src: 'https://picsum.photos/seed/ca-wedding-02/640/480',
-    alt: 'Engagement portrait at golden hour',
+    src: '/f2.jpg',
+    alt: '',
   },
   {
-    src: 'https://picsum.photos/seed/ca-wedding-03/640/860',
+    src: '/f3.jpg',
     alt: 'Close-up of the ring',
   },
   {
-    src: 'https://picsum.photos/seed/ca-wedding-04/640/480',
+    src: '/f4.jpg',
     alt: 'Candid laughter during the shoot',
   },
   {
-    src: 'https://picsum.photos/seed/ca-wedding-05/640/900',
+    src: 'f5.jpg',
     alt: 'Evening portrait by the water',
   },
 ]
