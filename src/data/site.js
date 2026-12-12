@@ -52,11 +52,11 @@ export const tracks = [
 
 export const galleryImages = [
   {
-    src: '/f1.jpg',
+    src: '/f2.jpg',
     alt: '',
   },
   {
-    src: '/f2.jpg',
+    src: '/f1.jpg',
     alt: '',
   },
   {
