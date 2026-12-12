@@ -1,8 +1,8 @@
 export const config = {
-  bride: 'Amara',
-  groom: 'Chidi',
-  monogram: 'C & A',
-  eventName: 'The Okonkwos',
+  bride: 'Praise-El',
+  groom: 'Sylvester',
+  monogram: 'S & P',
+  eventName: 'The Ibekwes and Ezeanakas',
   date: '2027-02-25T10:00:00',
   dateLabel: 'Saturday, 25th February 2027',
   ceremonyVenue: 'St. Michael\'s Cathedral, GRA',
@@ -79,7 +79,7 @@ export const registryItems = [
     name: 'Smart Refrigerator',
     price: '₦850,000',
     priceNum: 850000,
-    img: 'https://picsum.photos/seed/reg-fridge/600/500',
+    src: 'refrigerator.jfif',
     category: 'Kitchen',
   },
   {
@@ -87,7 +87,7 @@ export const registryItems = [
     name: 'Washing Machine',
     price: '₦420,000',
     priceNum: 420000,
-    img: 'https://picsum.photos/seed/reg-washer/600/600',
+    src: 'washing-machine.jfif',
     category: 'Laundry',
   },
   {
@@ -111,7 +111,7 @@ export const registryItems = [
     name: 'Gas Cooker & Oven',
     price: '₦380,000',
     priceNum: 380000,
-    img: 'https://picsum.photos/seed/reg-cooker/600/480',
+    src: 'cooker.jfif',
     category: 'Kitchen',
   },
   {
@@ -127,7 +127,7 @@ export const registryItems = [
     name: 'Air Conditioner (2 units)',
     price: '₦490,000',
     priceNum: 490000,
-    img: 'https://picsum.photos/seed/reg-ac/600/460',
+    src: 'air-conditioner.jfif',
     category: 'Home Comfort',
   },
   {
@@ -150,15 +150,15 @@ export const registryItems = [
 
 export const bankAccounts = [
   {
-    label: 'Bride — Amara',
+    label: 'Bride — Praise-El',
     bank: 'First Bank Nigeria',
-    accountName: 'Amara O. Nwosu',
+    accountName: 'Praise-El Ibekwe',
     accountNumber: '3012 4567 89',
   },
   {
-    label: 'Groom — Chidi',
+    label: 'Groom — Sylvester',
     bank: 'GTBank',
-    accountName: 'Chidi K. Okonkwo',
+    accountName: 'Sylvester Ezanaka',
     accountNumber: '0058 2341 76',
   },
 ]
