@@ -71,6 +71,18 @@ export const galleryImages = [
     src: 'f6.jpg',
     alt: 'Evening portrait by the water',
   },
+  {
+    src: 'f7.jpg',
+    alt: '',
+  },
+  {
+    src: 'f8.jpg',
+    alt: '',
+  },
+  {
+    src: 'f5.jpg',
+    alt: '',
+  },
 ]
 
 export const registryItems = [
@@ -79,7 +91,7 @@ export const registryItems = [
     name: 'Smart Refrigerator',
     price: '₦850,000',
     priceNum: 850000,
-    src: 'refrigerator.jfif',
+    src: '/refrigerator.jfif',
     category: 'Kitchen',
   },
   {
@@ -87,7 +99,7 @@ export const registryItems = [
     name: 'Washing Machine',
     price: '₦420,000',
     priceNum: 420000,
-    src: 'washing-machine.jfif',
+    src: '/washing-machine.jfif',
     category: 'Laundry',
   },
   {
@@ -111,7 +123,7 @@ export const registryItems = [
     name: 'Gas Cooker & Oven',
     price: '₦380,000',
     priceNum: 380000,
-    src: 'cooker.jfif',
+    src: '/cooker.jfif',
     category: 'Kitchen',
   },
   {
@@ -127,7 +139,7 @@ export const registryItems = [
     name: 'Air Conditioner (2 units)',
     price: '₦490,000',
     priceNum: 490000,
-    src: 'air-conditioner.jfif',
+    src: '/air-conditioner.jfif',
     category: 'Home Comfort',
   },
   {
