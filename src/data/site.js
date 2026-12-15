@@ -2,12 +2,12 @@ export const config = {
   bride: 'Praise-El',
   groom: 'Sylvester',
   monogram: 'P & S',
-  eventName: 'The Ibekwes and Ezeanakas',
-  date: '2027-02-25T10:00:00+01:00',
+  eventName: 'THE IBEKWES AND EZEANAKAS',
+  date: '2027-02-13T00:00:00+01:00',
   heroImage: '/f2.jpg',
-  dateLabel: 'Thursday, 25th February 2027',
-  ceremonyVenue: 'St. Michael\'s Cathedral, GRA',
-  receptionVenue: 'The Pearl Event Centre, Lekki',
+  dateLabel: 'Saturday 13th February 2027',
+  ceremonyVenue: 'Remnant Tent, 465 Ziks Avenue, Agu-Awka, by Ring Road Roundabout',
+  receptionVenue: 'Follows immediately at the same venue',
   dressCode: 'Teal, Champagne & White',
   rsvpDeadline: '1st February 2027',
 }
@@ -50,15 +50,15 @@ export const galleryImages = [
   },
   {
     src: '/f3.jpg',
-    alt: 'Close-up of the ring',
+    alt: 'A moment from the couple’s story',
   },
   {
     src: '/f4.jpg',
-    alt: 'Candid laughter during the shoot',
+    alt: 'A moment from the couple’s story',
   },
   {
     src: '/f6.jpg',
-    alt: 'Evening portrait by the water',
+    alt: 'A moment from the couple’s story',
   },
   {
     src: '/f7.jpg',
