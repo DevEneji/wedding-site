@@ -4,6 +4,9 @@ export default {
   theme: {
     extend: {
       colors: {
+        heritage: '#062F2C',
+        ivory: '#F5F0E6',
+        gold: { DEFAULT: '#C9A96E', light: '#EAD7AD' },
         teal: {
           950: '#00313A',
           900: '#004D5A',

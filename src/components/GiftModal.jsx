@@ -1,12 +1,21 @@
 import { useEffect, useRef, useState } from 'react'
-import { bankAccounts, config } from '../data/site'
+import { config } from '../data/site'
 
-export default function GiftModal({ onClose, item = null }) {
+export default function GiftModal({ onClose }) {
   const dialogRef      = useRef(null)
   const closeRef       = useRef(null)
   const previousFocus  = useRef(null)
-  // copiedId tracks which account number was just copied
-  const [copiedId, setCopiedId] = useState(null)
+  const [copiedAccount, setCopiedAccount] = useState('')
+
+  const copyAccountNumber = async (label, number) => {
+    try {
+      await navigator.clipboard.writeText(number)
+      setCopiedAccount(label)
+      window.setTimeout(() => setCopiedAccount(''), 1800)
+    } catch {
+      setCopiedAccount('')
+    }
+  }
 
   useEffect(() => {
     previousFocus.current = document.activeElement
@@ -33,20 +42,7 @@ export default function GiftModal({ onClose, item = null }) {
     }
   }, [onClose])
 
-  /*
-    FIX 3: copyAccount now:
-    1. Sets copiedId to the account label so the correct button shows "Copied ✓"
-    2. Resets after 2s — matching the toast-pop animation duration
-  */
-  async function copyAccount(accountNumber, label) {
-    try {
-      await navigator.clipboard.writeText(accountNumber.replace(/\s/g, ''))
-    } catch {
-      // Clipboard unavailable — number is still visible to transcribe
-    }
-    setCopiedId(label)
-    setTimeout(() => setCopiedId(null), 2000)
-  }
+
 
   return (
     <div
@@ -89,78 +85,35 @@ export default function GiftModal({ onClose, item = null }) {
             id="gift-modal-description"
             className="mx-auto mt-4 max-w-md text-sm font-light leading-relaxed text-sand-100/60"
           >
-            Your presence is already the greatest gift.
-            {item
-              ? ` To help with the ${item.name}, you can use either account below.`
-              : "If you'd like to contribute to our new home, here's where to send love."
-            }
+            Your presence is already the greatest gift. If you'd like to contribute to our new home, we would be sincerely grateful.
           </p>
         </div>
 
-        {/* Account cards */}
-        <div className="relative mt-8 space-y-3">
-          {bankAccounts.map(acc => (
-            <div
-              key={acc.label}
-              className="rounded-2xl border border-sand-100/10 bg-teal-950/45 p-5"
-            >
-              <p className="text-[10px] uppercase tracking-[0.3em] text-sand-300/80">{acc.label}</p>
-              <dl className="mt-4 space-y-3">
-
-                {/* Bank + Account Name — bumped contrast from /40 → /55 */}
-                {[
-                  ['Bank',         acc.bank],
-                  ['Account Name', acc.accountName],
-                ].map(([dt, dd]) => (
-                  <div key={dt} className="flex items-center justify-between gap-5">
-                    <dt className="text-xs font-light text-sand-100/55">{dt}</dt>
-                    <dd className="text-right text-sm font-light text-sand-100/88">{dd}</dd>
-                  </div>
-                ))}
-
-                {/* Account number row with copy button */}
-                <div className="border-t border-sand-100/10 pt-3">
-                  <div className="flex items-center justify-between gap-3">
-                    <div>
-                      <dt className="text-[10px] font-light text-sand-100/55">Account Number</dt>
-                      <dd className="mt-1 font-body text-lg font-light tabular-nums tracking-wide text-sand">
-                        {acc.accountNumber}
-                      </dd>
-                    </div>
-
-                    {/*
-                      FIX 3: Button shows "Copied ✓" with a green tint for 2s,
-                      then resets. The toast-pop animation is applied via
-                      .animate-toast for a smooth appear → linger → fade out.
-                    */}
-                    <div className="relative">
-                      <button
-                        type="button"
-                        onClick={() => copyAccount(acc.accountNumber, acc.label)}
-                        className={`min-h-11 shrink-0 rounded-full border px-4 text-[10px] uppercase tracking-widest transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sand ${
-                          copiedId === acc.label
-                            ? 'border-emerald-400/50 bg-emerald-400/10 text-emerald-300'
-                            : 'border-sand-300/25 text-sand-100/65 hover:border-sand-300/55 hover:text-sand'
-                        }`}
-                      >
-                        {copiedId === acc.label ? 'Copied ✓' : 'Copy'}
-                      </button>
-
-                      {/* Floating toast confirmation */}
-                      {copiedId === acc.label && (
-                        <span
-                          aria-live="polite"
-                          className="animate-toast pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-emerald-400/15 border border-emerald-400/25 px-3 py-1 text-[10px] text-emerald-300"
-                        >
-                          Copied to clipboard
-                        </span>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              </dl>
-            </div>
-          ))}
+        <div className="relative mt-8 space-y-4">
+          <p className="text-center text-[10px] uppercase tracking-[0.3em] text-sand-300/70">Bank transfer details</p>
+          <div className="rounded-2xl border border-sand-100/15 bg-teal-950/45 p-5 sm:p-6">
+            <p className="text-[10px] uppercase tracking-[0.25em] text-sand-300/70">Bride's account</p>
+            <p className="mt-3 font-display text-2xl italic text-sand-100">Praise-El Ugwuchinyerem Ibekwe</p>
+            <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
+              <dt className="text-sand-100/45">Bank</dt><dd className="text-right text-sand-100/85">OPay</dd>
+              <dt className="text-sand-100/45">Account number</dt><dd className="text-right font-medium tracking-wider text-sand-100">7012525987</dd>
+            </dl>
+            <button type="button" onClick={() => copyAccountNumber('bride', '7012525987')} className="mt-4 w-full rounded-full border border-sand-100/20 px-4 py-2.5 text-xs uppercase tracking-[0.16em] text-sand-200 transition hover:bg-sand-100/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sand">
+              {copiedAccount === 'bride' ? 'Copied account number' : 'Copy account number'}
+            </button>
+          </div>
+          <div className="rounded-2xl border border-sand-100/15 bg-teal-950/45 p-5 sm:p-6">
+            <p className="text-[10px] uppercase tracking-[0.25em] text-sand-300/70">Groom's account</p>
+            <p className="mt-3 font-display text-2xl italic text-sand-100">Ezeanaka Sylvester Okechukwu</p>
+            <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
+              <dt className="text-sand-100/45">Bank</dt><dd className="text-right text-sand-100/85">OPay</dd>
+              <dt className="text-sand-100/45">Account number</dt><dd className="text-right font-medium tracking-wider text-sand-100">9035632541</dd>
+            </dl>
+            <button type="button" onClick={() => copyAccountNumber('groom', '9035632541')} className="mt-4 w-full rounded-full border border-sand-100/20 px-4 py-2.5 text-xs uppercase tracking-[0.16em] text-sand-200 transition hover:bg-sand-100/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sand">
+              {copiedAccount === 'groom' ? 'Copied account number' : 'Copy account number'}
+            </button>
+          </div>
+          <p className="text-center text-xs font-light leading-relaxed text-sand-100/50">Thank you for celebrating with us and for every gift, big or small.</p>
         </div>
 
         {/* Sign-off */}

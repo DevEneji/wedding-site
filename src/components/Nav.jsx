@@ -32,9 +32,6 @@ export default function Nav() {
     return () => obs.disconnect()
   }, [location.pathname])
 
-  useEffect(() => {
-    if (location.pathname === '/support') setActive('/support')
-  }, [location.pathname])
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : ''
@@ -70,10 +67,7 @@ export default function Nav() {
     }
   }
 
-  const isActive = href =>
-    href === '/support'
-      ? location.pathname === '/support'
-      : activeHref === href && location.pathname === '/'
+  const isActive = href => activeHref === href && location.pathname === '/'
 
   return (
     <header
@@ -105,11 +99,11 @@ export default function Nav() {
               onClick={e => handleNav(e, link.href)}
               className={`relative py-2 text-xs font-light uppercase tracking-[0.18em] transition-colors duration-300 ${
                 isActive(link.href) ? 'text-sand' : 'text-sand-100/55 hover:text-sand-100'
-              } ${link.href === '/support' ? 'ml-2 rounded-full border border-sand-300/25 px-4 hover:border-sand-300/50' : ''}`}
+              }`}
             >
               {link.label}
               {/* Sliding underline — only for non-pill links */}
-              {link.href !== '/support' && (
+              {(
                 <span
                   className={`absolute inset-x-0 bottom-0 h-px origin-left bg-sand transition-transform duration-300 ${
                     isActive(link.href) ? 'scale-x-100' : 'scale-x-0'

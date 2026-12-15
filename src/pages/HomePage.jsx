@@ -8,7 +8,7 @@ import Footer from '../components/Footer'
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-teal-950">
+    <div className="heritage-home min-h-screen bg-teal-950">
       <Nav />
       <main>
         <HeroSection />

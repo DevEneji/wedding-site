@@ -18,7 +18,15 @@ export default function RSVPSection() {
   const [status, setStatus]       = useState('idle')
   const [submittedName, setName]  = useState('')
 
-  const update = e => setForm(f => ({ ...f, [e.target.name]: e.target.value }))
+  const update = e => {
+    const { name, value } = e.target
+    if (name === 'guests') {
+      const bounded = Math.min(6, Math.max(1, Number(value) || 1))
+      setForm(f => ({ ...f, guests: String(bounded) }))
+      return
+    }
+    setForm(f => ({ ...f, [name]: value }))
+  }
 
   async function handleSubmit(e) {
     e.preventDefault()
@@ -187,7 +195,8 @@ export default function RSVPSection() {
                         name="guests"
                         type="number"
                         min="1"
-                        max="6"
+                        max="2"
+                        inputMode="numeric"
                         value={form.guests}
                         onChange={update}
                         className="h-12 w-full bg-transparent text-center text-sm text-sand-100 outline-none"

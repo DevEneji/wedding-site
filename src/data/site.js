@@ -1,12 +1,13 @@
 export const config = {
   bride: 'Praise-El',
   groom: 'Sylvester',
-  monogram: 'S & P',
-  eventName: 'The Ibekwes and Ezeanakas',
-  date: '2027-02-25T10:00:00',
-  dateLabel: 'Saturday, 25th February 2027',
-  ceremonyVenue: 'St. Michael\'s Cathedral, GRA',
-  receptionVenue: 'The Pearl Event Centre, Lekki',
+  monogram: 'P & S',
+  eventName: 'THE IBEKWES AND EZEANAKAS',
+  date: '2027-02-13T00:00:00+01:00',
+  heroImage: '/f2.jpg',
+  dateLabel: 'Saturday 13th February 2027',
+  ceremonyVenue: 'Remnant Tent, 465 Ziks Avenue, Agu-Awka, by Ring Road Roundabout',
+  receptionVenue: 'Follows immediately at the same venue',
   dressCode: 'Teal, Champagne & White',
   rsvpDeadline: '1st February 2027',
 }
@@ -14,50 +15,38 @@ export const config = {
 export const tracks = [
   {
     track: '01',
-    year: '2020',
-    title: 'First Signal',
-    body: 'A LinkedIn connection that had no business leading anywhere. Chidi sent a note about a shared article. Amara replied three days later — long enough to seem unbothered, short enough that she clearly wasn\'t.',
+    year: 'Before we met',
+    title: 'Two Altars',
+    body: "Before we ever spoke, I was already praying — asking God for clear direction toward the woman I'd settle down with. She had asked God for her future long before my name meant anything to her, and had already been given a word about the sons she would raise. Then church brought us into the same space — and neither of us knew yet what had already been set in motion.",
   },
   {
     track: '02',
-    year: '2021',
-    title: 'Extended Play',
-    body: 'What began as two people in the same professional circle became the same person texting at midnight about nothing and everything. Nobody kept count of who started it.',
+    year: 'A moment of confirmation',
+    title: 'A Name Returns',
+    body: "What came next felt less like discovery and more like confirmation. In prayer, two scriptures settled on my heart — Psalm 8:2 and Matthew 21:16 — and the name that rose with them was hers. On her side, a scripture she'd carried long before we met returned to her the moment I came close, and a dream left her strangely at peace in my presence, even in its oddest details. It was as if we were both being shown the same thing from two different angles.",
   },
   {
     track: '03',
-    year: '2022',
-    title: 'Side B',
-    body: 'A beach weekend in Badagry that was supposed to be a group trip. By Sunday, the group had conveniently dispersed. The two of them stayed an extra day.',
+    year: 'A shared conviction',
+    title: 'Witnesses',
+    body: "Neither of us wanted to move on feeling alone in it. I took my conviction to my spiritual parents and close friends; she brought hers to her pastor's wife, her own friends, and her parents. One by one, the people who know us best said the same thing: proceed. What started as two private convictions became one shared conviction, held now by the people who'd watched us both grow.",
   },
   {
     track: '04',
-    year: '2023',
-    title: 'Interlude',
-    body: 'Separate cities, same timezone, same bad habit of calling at 11pm. The distance lasted eight months and made everything clearer.',
-  },
-  {
-    track: '05',
-    year: '2024',
-    title: 'The Turn',
-    body: 'Chidi showed up at Amara\'s office with no good excuse and a ring he\'d been carrying for two weeks. She said yes before he could fully explain himself.',
-  },
-  {
-    track: '06',
-    year: '2026',
-    title: 'Title Track',
-    body: 'The playlist finally has its name. Everyone who made it to this page is already part of the story.',
+    year: 'The decision is settled',
+    title: 'Ready',
+    body: "A message on trusting God with relationships reached her at exactly the moment she needed deeper assurance, settling the last of her questions. Prayer, counsel, and time had done their quiet work on both sides. What's left now isn't a decision still being made — it's one already settled, waiting only for the day it's spoken out loud in front of everyone who helped us get here.",
   },
 ]
 
 export const galleryImages = [
   {
     src: '/f2.jpg',
-    alt: '',
+    alt: 'A moment from the couple’s story',
   },
   {
     src: '/f1.jpg',
-    alt: '',
+    alt: 'A moment from the couple’s story',
   },
   {
     src: '/f3.jpg',
@@ -68,116 +57,26 @@ export const galleryImages = [
     alt: 'Candid laughter during the shoot',
   },
   {
-    src: 'f6.jpg',
+    src: '/f6.jpg',
     alt: 'Evening portrait by the water',
   },
   {
-    src: 'f7.jpg',
-    alt: '',
+    src: '/f7.jpg',
+    alt: 'A moment from the couple’s story',
   },
   {
-    src: 'f8.jpg',
-    alt: '',
+    src: '/f8.jpg',
+    alt: 'A moment from the couple’s story',
   },
   {
-    src: 'f5.jpg',
-    alt: '',
-  },
-]
-
-export const registryItems = [
-  {
-    id: 1,
-    name: 'Smart Refrigerator',
-    price: '₦850,000',
-    priceNum: 850000,
-    src: '/refrigerator.jfif',
-    category: 'Kitchen',
-  },
-  {
-    id: 2,
-    name: 'Washing Machine',
-    price: '₦420,000',
-    priceNum: 420000,
-    src: '/washing-machine.jfif',
-    category: 'Laundry',
-  },
-  {
-    id: 3,
-    name: 'King Bed Frame',
-    price: '₦680,000',
-    priceNum: 680000,
-    img: 'https://picsum.photos/seed/reg-bed/600/450',
-    category: 'Bedroom',
-  },
-  {
-    id: 4,
-    name: 'Living Room Sofa Set',
-    price: '₦1,200,000',
-    priceNum: 1200000,
-    img: 'https://picsum.photos/seed/reg-sofa/600/520',
-    category: 'Living Room',
-  },
-  {
-    id: 5,
-    name: 'Gas Cooker & Oven',
-    price: '₦380,000',
-    priceNum: 380000,
-    src: '/cooker.jfif',
-    category: 'Kitchen',
-  },
-  {
-    id: 6,
-    name: 'Dining Table & Chairs',
-    price: '₦560,000',
-    priceNum: 560000,
-    img: 'https://picsum.photos/seed/reg-dining/600/550',
-    category: 'Dining',
-  },
-  {
-    id: 7,
-    name: 'Air Conditioner (2 units)',
-    price: '₦490,000',
-    priceNum: 490000,
-    src: '/air-conditioner.jfif',
-    category: 'Home Comfort',
-  },
-  {
-    id: 8,
-    name: 'Microwave & Blender Set',
-    price: '₦145,000',
-    priceNum: 145000,
-    img: 'https://picsum.photos/seed/reg-micro/600/500',
-    category: 'Kitchen',
-  },
-  {
-    id: 9,
-    name: 'Smart TV (55")',
-    price: '₦720,000',
-    priceNum: 720000,
-    img: 'https://picsum.photos/seed/reg-tv/600/440',
-    category: 'Living Room',
-  },
-]
-
-export const bankAccounts = [
-  {
-    label: 'Bride — Praise-El',
-    bank: 'First Bank Nigeria',
-    accountName: 'Praise-El Ibekwe',
-    accountNumber: '3012 4567 89',
-  },
-  {
-    label: 'Groom — Sylvester',
-    bank: 'GTBank',
-    accountName: 'Sylvester Ezanaka',
-    accountNumber: '0058 2341 76',
+    src: '/f5.jpg',
+    alt: 'A moment from the couple’s story',
   },
 ]
 
 export const contacts = [
-  { name: 'Ngozi (Bride\'s side)', phone: '+234 803 000 0001' },
-  { name: 'Emeka (Groom\'s side)', phone: '+234 806 000 0002' },
+  { name: 'Esther (Bride\'s side)', phone: '+234 702 599 3229' },
+  { name: 'Ken (Groom\'s side)', phone: '+234 703 797 9290' },
 ]
 
 export const navLinks = [
@@ -185,5 +84,4 @@ export const navLinks = [
   { href: '/#gallery', label: 'Gallery' },
   { href: '/#wrapped', label: 'Our Story' },
   { href: '/#rsvp', label: 'RSVP' },
-  { href: '/support', label: 'Gift Registry' },
 ]

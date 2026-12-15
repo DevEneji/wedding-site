@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Gift registry image placeholder">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#063d3b"/><stop offset="1" stop-color="#0b2728"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="400" cy="255" r="105" fill="none" stroke="#d6b77a" stroke-width="3" opacity=".8"/>
+  <path d="M330 250h140v105H330zM315 235h170v25H315zM400 235c-55-5-66-65-28-65 22 0 28 34 28 65zm0 0c55-5 66-65 28-65-22 0-28 34-28 65z" fill="none" stroke="#e4c98e" stroke-width="5" stroke-linejoin="round"/>
+  <text x="400" y="430" text-anchor="middle" fill="#f3ead8" font-family="Georgia,serif" font-size="34" font-style="italic">A gift for their new beginning</text>
+</svg>

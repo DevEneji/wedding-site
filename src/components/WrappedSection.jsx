@@ -23,7 +23,7 @@ export default function WrappedSection() {
   return (
     <section
       id="wrapped"
-      className="relative overflow-hidden border-y border-sand-100/10 bg-gradient-to-b from-teal-900/70 to-teal-950 px-5 py-24 sm:px-8 md:py-32"
+      className="relative overflow-hidden border-y border-sand-100/10 bg-teal-950 px-5 py-24 sm:px-8 md:py-32"
     >
       <div aria-hidden className="absolute -left-40 top-1/3 h-96 w-96 rounded-full bg-teal-600/10 blur-3xl" />
 
@@ -32,13 +32,13 @@ export default function WrappedSection() {
         {/* Section header */}
         <div className="mb-12 max-w-2xl">
           <p className="text-xs font-light uppercase tracking-[0.35em] text-sand-300/70">
-            2020 — 2026 · Six chapters
+            A journey of two hearts · Four chapters
           </p>
           <h2 className="mt-3 font-display text-5xl font-light italic text-sand-100 md:text-6xl">
             Our story
           </h2>
           <p className="mt-4 max-w-md text-sm font-light leading-relaxed text-sand-100/55">
-            Every beginning has a moment. Here are a few of ours.
+            Before our paths crossed, God was already writing the story. These are four moments that brought us here.
           </p>
         </div>
 

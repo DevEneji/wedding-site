@@ -69,7 +69,7 @@ export default function GallerySection() {
             </h2>
           </div>
           <p className="max-w-xs text-sm font-light leading-relaxed text-sand-100/50 md:text-right">
-            Five frames from the chapters that brought us here.
+            Eight photographs from the chapters that brought us here.
           </p>
         </div>
 
@@ -82,7 +82,7 @@ export default function GallerySection() {
               onClick={() => { setSelected(i); setLbKey(k => k + 1) }}
               style={revealed ? { animation: `card-reveal 0.55s cubic-bezier(0.22,1,0.36,1) ${i * 90}ms both` } : { opacity: 0 }}
               className={`group relative overflow-hidden rounded-[1.5rem] border border-sand-100/10 bg-teal-900 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sand ${layouts[i % layouts.length]}`}
-              aria-label={`View ${img.alt}`}
+              aria-label={`View photograph ${i + 1}: ${img.alt || 'A moment from the couple’s story'}`}
             >
               <img
                 src={img.src}
