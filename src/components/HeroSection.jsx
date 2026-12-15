@@ -108,7 +108,7 @@ export default function HeroSection() {
           {/* 2 — Tagline */}
           <div className="mt-6 overflow-hidden">
             <p className="animate-fade-up delay-75 font-display text-base italic text-sand-200/75 sm:text-lg">
-              Request the honor of your presence as
+              Together with their families
             </p>
           </div>
 
@@ -116,14 +116,14 @@ export default function HeroSection() {
           <h1 className="animate-fade-up delay-150 mt-3 font-display font-light leading-[0.85] tracking-[-0.03em] text-sand-100">
             <span className="block text-[clamp(3.8rem,13vw,8.5rem)]">{config.bride}</span>
             <span className="my-2 block font-display text-[clamp(1.8rem,4.5vw,3.5rem)] italic text-sand-300">
-              And
+              &amp;
             </span>
             <span className="block text-[clamp(3.8rem,13vw,8.5rem)]">{config.groom}</span>
           </h1>
 
           {/* 4 — Invitation copy */}
           <p className="animate-fade-up delay-225 mx-auto mt-6 max-w-sm text-sm font-light leading-relaxed text-sand-100/70 sm:text-base">
-            exchange their vows on
+            request the honour of your presence as they exchange vows
           </p>
 
           {/* 5 — Date */}
@@ -154,7 +154,7 @@ export default function HeroSection() {
                 className="rounded-2xl border border-sand-100/15 bg-teal-950/40 p-4 backdrop-blur-md"
               >
                 <p className="text-[9px] uppercase tracking-[0.3em] text-sand-300/80">{label}</p>
-                <p className="mt-1 text-sm font-light leading-relaxed text-sand-100/80">{value}</p>
+                <p className="mt-1 text-sm font-light text-sand-100/80">{value}</p>
               </div>
             ))}
           </div>

@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { contacts, config } from '../data/site'
 
+const MAX_GUESTS = 2
+
 function encode(data) {
   return Object.entries(data)
     .map(([k, v]) => `${encodeURIComponent(k)}=${encodeURIComponent(v)}`)
@@ -21,7 +23,7 @@ export default function RSVPSection() {
   const update = e => {
     const { name, value } = e.target
     if (name === 'guests') {
-      const bounded = Math.min(6, Math.max(1, Number(value) || 1))
+      const bounded = Math.min(MAX_GUESTS, Math.max(1, Number(value) || 1))
       setForm(f => ({ ...f, guests: String(bounded) }))
       return
     }
@@ -32,11 +34,12 @@ export default function RSVPSection() {
     e.preventDefault()
     setStatus('submitting')
     setName(form.name.trim().split(' ')[0] || 'friend')
+    const safeForm = { ...form, guests: String(Math.min(MAX_GUESTS, Math.max(1, Number(form.guests) || 1))) }
     try {
       const res = await fetch('/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: encode({ 'form-name': 'rsvp', ...form }),
+        body: encode({ 'form-name': 'rsvp', ...safeForm }),
       })
       setStatus(res.ok ? 'done' : 'error')
     } catch {
@@ -195,7 +198,7 @@ export default function RSVPSection() {
                         name="guests"
                         type="number"
                         min="1"
-                        max="2"
+                        max={MAX_GUESTS}
                         inputMode="numeric"
                         value={form.guests}
                         onChange={update}
@@ -204,7 +207,7 @@ export default function RSVPSection() {
                       <button
                         type="button"
                         aria-label="Add one guest"
-                        onClick={() => setForm(f => ({ ...f, guests: String(Math.min(6, Number(f.guests) + 1)) }))}
+                        onClick={() => setForm(f => ({ ...f, guests: String(Math.min(MAX_GUESTS, Number(f.guests) + 1)) }))}
                         className="h-12 w-12 shrink-0 text-xl text-sand-100/50 transition hover:text-sand"
                       >+</button>
                     </div>
