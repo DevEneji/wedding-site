@@ -84,4 +84,5 @@ export const navLinks = [
   { href: '/#gallery', label: 'Gallery' },
   { href: '/#wrapped', label: 'Our Story' },
   { href: '/#rsvp', label: 'RSVP' },
+  { href: '/#gift', label: 'Gift The Couple' },
 ]

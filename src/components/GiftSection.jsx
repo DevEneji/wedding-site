@@ -7,7 +7,7 @@ export default function GiftSection() {
 
   return (
     <>
-      <section className="relative overflow-hidden border-t border-sand-100/10 bg-teal-950 px-5 py-24 sm:px-8">
+      <section id="gift" className="relative overflow-hidden border-t border-sand-100/10 bg-teal-950 px-5 py-24 sm:px-8">
         <div aria-hidden className="pointer-events-none absolute left-1/2 top-0 h-72 w-72 -translate-x-1/2 rounded-full bg-sand-300/6 blur-3xl" />
         <div className="relative mx-auto max-w-3xl text-center">
           <div className="mb-10 flex items-center justify-center gap-4">

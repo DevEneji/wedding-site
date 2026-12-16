@@ -67,8 +67,12 @@ export default function GiftModal({ onClose }) {
           type="button"
           onClick={onClose}
           aria-label="Close gift details"
-          className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full border border-sand-100/15 text-lg text-sand-100/55 transition hover:border-sand-100/40 hover:bg-sand-100/8 hover:text-sand-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sand"
-        >×</button>
+          className="absolute right-4 top-4 z-20 flex h-12 w-12 cursor-pointer touch-manipulation items-center justify-center rounded-full border border-sand-100/20 bg-teal-950/60 text-2xl text-sand-100/75 transition hover:border-sand-100/50 hover:bg-sand-100/15 hover:text-sand-100 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sand"
+        >
+          <span aria-hidden="true" className="pointer-events-none">
+            ×
+          </span>
+        </button>
 
         {/* Header */}
         <div className="relative text-center">
